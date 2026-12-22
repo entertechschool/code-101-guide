@@ -268,30 +268,7 @@ console.log(cercanía);
 
 > 💡 **`Math.abs()`** devuelve el valor absoluto (siempre positivo). `Math.abs(-7)` es `7`. Útil para medir "distancia" sin importar la dirección.
 
-### 3.3 Segundo Intento con Validación
-
-Agrega un segundo intento que también valida:
-
-```js
-// --- Segundo intento (si no acertó) ---
-if (!isNaN(intento) && intento >= 1 && intento <= 100 && intento !== numeroSecreto) {
-  let intento2 = prompt('Intenta de nuevo (1-100):');
-  intento2 = Number(intento2);
-
-  if (isNaN(intento2) || intento2 < 1 || intento2 > 100) {
-    alert('⚠️ Entrada inválida. El número era ' + numeroSecreto);
-  } else if (intento2 === numeroSecreto) {
-    alert('🎉 ¡Correcto en el segundo intento! El número era ' + numeroSecreto);
-  } else {
-    let pista = intento2 > numeroSecreto ? 'alto' : 'bajo';
-    alert(`Muy ${pista}. El número era ${numeroSecreto}`);
-  }
-}
-```
-
-> 💡 **Observa:** `intento2 > numeroSecreto ? 'alto' : 'bajo'` usa el ternario para elegir la palabra de la pista en una sola línea.
-
-### 3.4 Commit Final
+### 3.3 Commit Final
 
 ```bash
 git add script.js
@@ -299,7 +276,7 @@ git commit -m "feat: validación con isNaN, rango 1-100 y operador ternario"
 git push
 ```
 
-✅ **Checkpoint:** El juego valida que la entrada sea un número entre 1 y 100, rechaza texto y números fuera de rango, usa operadores lógicos (`&&`, `||`) y el operador ternario.
+✅ **Checkpoint:** El juego valida que la entrada sea un número entre 1 y 100, rechaza texto y números fuera de rango, usa el operador lógico `||` y el operador ternario.
 
 ---
 
