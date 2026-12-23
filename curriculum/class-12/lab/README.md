@@ -43,7 +43,7 @@ Presentar tu juego "Adivina el Número" en una demo de 3 minutos, demostrando fu
 ## Checklist Pre-Presentación
 
 - [ ] El juego genera un número aleatorio entre 1 y 100
-- [ ] Tu juego tiene tu propio tema: fondo, colores, fuente y textos (Lab 11, Parte 4)
+- [ ] Tu juego tiene tu propio tema: fondo, colores, fuente y textos
 - [ ] El input brilla al enfocarse y el botón tiene micro-interacciones
 - [ ] Las pistas (alto/bajo/correcto) aparecen con colores
 - [ ] Al ganar, la tarjeta brilla verde (celebración visual)
